@@ -1,20 +1,20 @@
 {
-  "name": "superjson",
-  "package": "superjson",
-  "version": "1.0.0",
-  "title": "مكتبة superjson — مكتبة superjson للغة APL للغة APL",
-  "description": "مكتبة superjson للغة APL. كلمات عربية للغة APL تلف حزمة superjson.",
-  "entry": "superjson_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "superjson"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "superjson"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-superjson"
+ "name": "superjson",
+ "package": "superjson",
+ "version": "1.0.0",
+ "title": "مكتبة superjson للغة APL",
+ "description": "مكتبة superjson للغة APL. كلمات عربية للغة APL تلف حزمة superjson.",
+ "entry": "superjson_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "superjson"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "superjson"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-superjson"
 }
