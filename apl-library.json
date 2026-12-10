@@ -3,7 +3,7 @@
  "package": "superjson",
  "version": "1.0.0",
  "title": "مكتبة superjson للغة APL",
- "description": "مكتبة superjson للغة APL. كلمات عربية للغة APL تلف حزمة superjson.",
+ "description": "ترميز JSON قابل للتوسيع بأنواع مخصّصة بأسماء عربية: التعليقات والكتابة.",
  "entry": "superjson_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
